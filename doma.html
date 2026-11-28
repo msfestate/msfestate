@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MSFestate — Дома</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" as="image" href="images/thumbs/01.jpg" fetchpriority="high">
+  <script>
+  (function () {
+    try {
+      var p = new URLSearchParams(location.search || "");
+      var theme = p.get("theme") || localStorage.getItem("theme");
+      if (theme === "dark" || theme === "light") {
+        document.documentElement.setAttribute("data-theme", theme);
+        localStorage.setItem("theme", theme);
+      }
+      var lang = p.get("lang") || localStorage.getItem("lang") || "ru";
+      if (lang === "en" || lang === "lv" || lang === "ru") {
+        document.documentElement.lang = lang;
+        localStorage.setItem("lang", lang);
+      }
+    } catch (err) {}
+  })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body data-page="houses">
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="MSFestate"><span class="logo-mark"><span class="logo-top">MSF</span><span class="logo-bottom">estate</span></span></a>
+
+      <nav class="nav">
+        <a href="kvartiry.html" data-i18n="nav_apartments">Квартиры</a>
+        <a href="doma.html" class="active" data-i18n="nav_houses">Дома</a>
+        <a href="zemlya.html" data-i18n="nav_land">Земля</a>
+        <a href="kommercheskaya.html" data-i18n="nav_commercial">Коммерческая недвижимость</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="izbrannoe.html" class="fav-link" title="Избранное" aria-label="Избранное"><svg class="fav-logo" viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><polygon points="11.83,17.63 11.41,19.59 11.06,19.80 9.31,20.15 11.13,21.34 10.92,23.44 12.52,22.11 14.55,22.88 13.71,20.92 15.11,19.24 13.01,19.45"/><polygon points="20.15,12.66 18.75,14.97 16.09,14.83 17.84,16.79 16.86,19.38 19.38,18.33 21.41,20.08 21.20,17.35 23.44,15.88 20.92,15.32"/><polygon points="6.72,0.56 6.02,6.30 0.56,8.26 5.81,10.71 5.95,16.51 9.94,12.24 15.46,13.92 12.66,8.82 15.95,4.06 10.29,5.18"/></svg></a>
+        <button type="button" class="theme-toggle" title="Theme" aria-label="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+
+        <div class="lang-switcher">
+          <button class="lang-btn" data-lang="en"> EN
+          </button>
+          <button class="lang-btn" data-lang="lv"> LV
+          </button>
+          <button class="lang-btn active" data-lang="ru"> RU
+          </button>
+        </div>
+
+        <a href="tel:+37120123456" class="contact" title="+371 20 123 456">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          ···
+        </a>
+        <a href="mailto:info@msfestate.com" class="contact" title="info@msfestate.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          ···
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main houses-catalog">
+    <div class="catalog-inner">
+      <div class="property-card-host" id="cardHost" data-listing="tulpe24">
+        <a href="index.html" class="property-card" id="houseCard">
+        <div class="property-card-photo">
+          <img src="images/thumbs/01.jpg" alt="Tulpe 24, Rājumi" width="440" height="659" decoding="async" fetchpriority="high">
+        </div>
+        <div class="property-card-gallery">
+          <img src="images/thumbs/02.jpg" alt="" width="440" height="412" decoding="async">
+          <img src="images/thumbs/03.jpg" alt="" width="440" height="212" decoding="async">
+          <img src="images/thumbs/04.jpg" alt="" width="440" height="198" decoding="async">
+          <img src="images/thumbs/05.jpg" alt="" width="440" height="792" decoding="async">
+          <img src="images/thumbs/06.jpg" alt="" width="440" height="587" decoding="async" loading="lazy">
+          <img src="images/thumbs/07.jpg" alt="" width="440" height="587" decoding="async" loading="lazy">
+          <img src="images/thumbs/08.jpg" alt="" width="440" height="587" decoding="async" loading="lazy">
+          <img src="images/thumbs/09.jpg" alt="" width="440" height="330" decoding="async" loading="lazy">
+          <img src="images/thumbs/10.jpg" alt="" width="440" height="936" decoding="async" loading="lazy">
+          <img src="images/thumbs/11.jpg" alt="" width="440" height="330" decoding="async" loading="lazy">
+          <img src="images/thumbs/12.jpg" alt="" width="440" height="330" decoding="async" loading="lazy">
+          <img src="images/thumbs/13.jpg" alt="" width="440" height="587" decoding="async" loading="lazy">
+        </div>
+        <div class="property-card-info">
+          <div class="property-card-price">40 500 €</div>
+          <div class="property-card-facts">
+            <div class="pc-fact">
+              <span class="pc-label" data-i18n="city_parish">Город/волость:</span>
+              <span class="pc-value" data-i18n="city_parish_val">Олайнская вол.</span>
+            </div>
+            <div class="pc-fact">
+              <span class="pc-label" data-i18n="district">Город, Район:</span>
+              <span class="pc-value" data-i18n="district_val">Рижский р-он</span>
+            </div>
+            <div class="pc-fact">
+              <span class="pc-label" data-i18n="village">Посёлок:</span>
+              <span class="pc-value">Rājumi</span>
+            </div>
+            <div class="pc-fact">
+              <span class="pc-label" data-i18n="street">Улица:</span>
+              <span class="pc-value">Tulpe 24</span>
+            </div>
+            <div class="pc-fact">
+              <span class="pc-label" data-i18n="rooms">Комнат:</span>
+              <span class="pc-value">3</span>
+            </div>
+            <div class="pc-fact">
+              <span class="pc-label" data-i18n="area">Площадь:</span>
+              <span class="pc-value">120 м²</span>
+            </div>
+            <div class="pc-fact">
+              <span class="pc-label" data-i18n="floors">Этаж:</span>
+              <span class="pc-value">2</span>
+            </div>
+            <div class="pc-fact">
+              <span class="pc-label" data-i18n="land">Площадь земли:</span>
+              <span class="pc-value">632 м²</span>
+            </div>
+          </div>
+        </div>
+        <div class="property-card-desc-col">
+          <div class="property-card-desc-wrap">
+            <p data-i18n="desc1">Продаётся утеплённый деревянный каркасный двухэтажный жилой дом с гаражом, подвалом, террасой и баней, в Раюми, Олайнской волости, в Олайнском крае.</p>
+            <p data-i18n="desc2">Недвижимость зарегистрирована в земельной книге</p>
+            <p data-i18n="includes_list">Земельный участок — 632 м²<br>Жилой дом с гаражом, подвалом и террасой — 120 м²<br>Баня — 10 м²</p>
+            <p data-i18n="desc3">В жилом доме на первом этаже расположены две комнаты с выходом на террасу и кухня, на втором этаже — одна комната.</p>
+            <p data-i18n="features">— бетонный фундамент с железобетонными перекрытиями на первом этаже<br>— установлены пластиковые стеклопакеты<br>— подключение электричества от АО "Latvenergo"<br>— источник водоснабжения: скважина и бойлер для подогрева воды<br>— отопление: камин и дровяная печь</p>
+          </div>
+        </div>
+      </a>
+        <!-- Контекстное меню карточки (два пальца на трекпаде / правая кнопка): по центру блока -->
+        <div class="card-menu" id="cardMenu" hidden>
+          <div class="card-menu-panel" role="menu" aria-label="MSFestate">
+            <button type="button" class="card-menu-item" role="menuitem" data-card-action="pdf">
+              <span class="card-menu-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+              <span class="card-menu-label" data-i18n="btn_save">Скачать PDF</span>
+            </button>
+            <a href="karta.html" class="card-menu-item" role="menuitem" data-card-action="map">
+              <span class="card-menu-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <span class="card-menu-label" data-i18n="btn_map">На карте</span>
+            </a>
+            <button type="button" class="card-menu-item" role="menuitem" data-card-action="share">
+              <span class="card-menu-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span>
+              <span class="card-menu-label" data-i18n="share_label">Поделиться</span>
+            </button>
+            <div class="card-menu-sep" aria-hidden="true"></div>
+            <button type="button" class="card-menu-item" role="menuitem" data-card-action="fav">
+              <span class="card-menu-icon card-menu-star"><svg class="fav-logo" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><polygon points="11.83,17.63 11.41,19.59 11.06,19.80 9.31,20.15 11.13,21.34 10.92,23.44 12.52,22.11 14.55,22.88 13.71,20.92 15.11,19.24 13.01,19.45"/><polygon points="20.15,12.66 18.75,14.97 16.09,14.83 17.84,16.79 16.86,19.38 19.38,18.33 21.41,20.08 21.20,17.35 23.44,15.88 20.92,15.32"/><polygon points="6.72,0.56 6.02,6.30 0.56,8.26 5.81,10.71 5.95,16.51 9.94,12.24 15.46,13.92 12.66,8.82 15.95,4.06 10.29,5.18"/></svg></span>
+              <span class="card-menu-label" data-fav-label>В избранное</span>
+            </button>
+          </div>
+          <div class="card-menu-toast" id="cardMenuToast" hidden></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
