@@ -848,27 +848,6 @@ body {
   min-width: 48px;
 }
 
-.gallery-tour-btn {
-  position: relative; overflow: hidden;
-  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-  height: 32px; padding: 0 12px; margin-left: 4px;
-  border: none; border-radius: 8px;
-  background: #1d1d1f; color: #fff;
-  font-size: 12.5px; font-weight: 500; font-family: inherit;
-  cursor: pointer; white-space: nowrap;
-  transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1), opacity 0.3s ease, box-shadow 0.4s ease, background 0.35s ease;
-}
-.gallery-tour-btn::before {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,0.18) 50%, transparent 70%);
-  background-size: 200% 100%; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;
-}
-.gallery-tour-btn:hover::before { opacity: 1; animation: shimmer 1.2s ease; }
-.gallery-tour-btn:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 8px 24px rgba(0,0,0,0.18); }
-.gallery-tour-btn:active { transform: scale(0.97); }
-.gallery-tour-btn svg { flex-shrink: 0; transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1); }
-.gallery-tour-btn:hover svg { transform: translateX(2px); }
-[data-theme="dark"] .gallery-tour-btn { background: #f5f5f7; color: #1d1d1f; }
 
 /* Focus mode: one large + thumbs */
 .photos.mode-focus {
@@ -2193,69 +2172,6 @@ body.page-ready .map-page .map-actions {
 }
 
 
-/* Tour start button (between gallery and facts) */
-.tour-col {
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  padding-top: 36px;
-  min-width: 0;
-}
-.tour-start-btn {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: 52px;
-  padding: 14px 8px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: var(--chip-bg, #f5f5f7);
-  color: var(--text);
-  font-size: 10.5px;
-  font-weight: 600;
-  font-family: inherit;
-  letter-spacing: 0.02em;
-  cursor: pointer;
-  writing-mode: horizontal-tb;
-  text-align: center;
-  line-height: 1.25;
-  transition: background 0.25s, transform 0.3s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.25s, border-color 0.25s;
-}
-.tour-start-btn svg {
-  flex-shrink: 0;
-}
-.tour-start-btn:hover {
-  background: #1d1d1f;
-  color: #fff;
-  border-color: #1d1d1f;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
-}
-[data-theme="dark"] .tour-start-btn:hover {
-  background: #f5f5f7;
-  color: #1d1d1f;
-  border-color: #f5f5f7;
-}
-.tour-start-btn:active {
-  transform: scale(0.96);
-}
-
-@media (max-width: 860px) {
-  .tour-col {
-    padding-top: 0;
-    justify-content: stretch;
-  }
-  .tour-start-btn {
-    flex-direction: row;
-    width: 100%;
-    padding: 12px 16px;
-    font-size: 13px;
-    border-radius: 10px;
-  }
-}
-
 /* Hide scrollbars / no gallery clipping */
 html, body {
   scrollbar-width: none;
@@ -2285,108 +2201,6 @@ body::-webkit-scrollbar {
   clip-path: none !important;
 }
 
-/* Lightbox narration */
-.lb-play {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 14px;
-  padding: 10px 18px;
-  border: none;
-  border-radius: 999px;
-  background: rgba(255,255,255,0.16);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 500;
-  font-family: inherit;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  transition: background 0.25s, transform 0.3s, box-shadow 0.25s;
-  z-index: 5;
-}
-.lb-play:hover {
-  background: rgba(255,255,255,0.28);
-  transform: scale(1.04);
-}
-.lb-play.is-playing {
-  background: #fff;
-  color: #1d1d1f;
-}
-.lb-play .lb-stop-icon { display: none; }
-.lb-play.is-playing .lb-play-icon { display: none; }
-.lb-play.is-playing .lb-stop-icon { display: block; }
-
-.lb-narrate {
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: min(340px, 38vw);
-  background: rgba(12,12,14,0.92);
-  backdrop-filter: blur(20px) saturate(140%);
-  -webkit-backdrop-filter: blur(20px) saturate(140%);
-  color: #f5f5f7;
-  z-index: 6;
-  display: flex;
-  flex-direction: column;
-  transform: translateX(-105%);
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-  border-right: 1px solid rgba(255,255,255,0.08);
-  box-shadow: 8px 0 32px rgba(0,0,0,0.35);
-}
-.lb-narrate.open { transform: translateX(0); }
-.lb-narrate-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 18px 18px 12px;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-  flex-shrink: 0;
-}
-.lb-narrate-title {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.55);
-}
-.lb-narrate-close {
-  width: 28px;
-  height: 28px;
-  border: none;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.1);
-  color: #fff;
-  font-size: 18px;
-  line-height: 1;
-  cursor: pointer;
-}
-.lb-narrate-close:hover { background: rgba(255,255,255,0.22); }
-.lb-narrate-body {
-  flex: 1;
-  overflow-y: auto;
-  padding: 18px 20px 28px;
-  font-size: 14.5px;
-  line-height: 1.65;
-  color: rgba(255,255,255,0.92);
-  scrollbar-width: thin;
-}
-.lb-narrate-body .narrate-photo-title {
-  font-size: 15px;
-  font-weight: 600;
-  color: #fff;
-  margin-bottom: 10px;
-}
-.lb-narrate-body .narrate-meta {
-  font-size: 12px;
-  color: rgba(255,255,255,0.45);
-  margin-bottom: 14px;
-}
-.lb-narrate-body p { margin: 0; }
-@media (max-width: 720px) {
-  .lb-narrate { width: min(100%, 100vw); }
-}
 
 
 /* ========== Houses catalog — larger grid, more description ========== */
@@ -3279,24 +3093,6 @@ html[data-theme="dark"] .glass-dock .gallery-tool.active {
   font-size: 13px;
   color: var(--gd-text-2);
 }
-.glass-dock .gallery-tour-btn {
-  height: 40px;
-  padding: 0 20px;
-  margin-left: 4px;
-  border: 0;
-  border-radius: 999px;
-  font-size: 13.5px;
-  font-weight: 500;
-  color: var(--gd-text);
-  background: var(--gd-pill);
-  box-shadow: var(--gd-pill-shadow);
-}
-.glass-dock .gallery-tour-btn::before { display: none; }
-.glass-dock .gallery-tour-btn:hover {
-  transform: translateY(-1px);
-  box-shadow: var(--gd-pill-shadow-hover);
-}
-.glass-dock .gallery-tour-btn:active { transform: scale(0.97); }
 
 /* Кнопки справа — той же высоты */
 html .page-listing .glass-dock .map-btn-listing,
@@ -3328,7 +3124,6 @@ html .page-listing .glass-dock .share-btn svg { width: 17px; height: 17px; }
   .page-listing > .glass-dock { margin: 0 0 44px; border-radius: 28px; }
   .glass-dock .gallery-toolbar { flex: 1 1 100%; justify-content: space-between; }
   .glass-dock .gallery-tool { width: 38px; height: 38px; }
-  .glass-dock .gallery-tour-btn { margin-left: 0; padding: 0 14px; }
 }
 
 
@@ -3473,7 +3268,6 @@ html[data-theme="dark"] .page-listing .glass-dock .action-btn-secondary {
 }
 html .page-listing .glass-dock .share-btn { width: 44px; height: 44px; }
 .glass-dock .gallery-tool { width: 44px; height: 44px; }
-.glass-dock .gallery-tour-btn { height: 44px; }
 
 /* Кнопка «Подробное описание местности» — стеклянная таблетка как «На карте» */
 .glass-dock .action-btn-secondary,
@@ -3831,7 +3625,6 @@ html[data-theme="dark"] .fav-toast {
   .glass-dock .listing-actions { gap: 8px; }
   .glass-dock .gallery-toolbar { gap: 6px; }
   .glass-dock .gallery-counter { margin: 0 2px; min-width: 46px; }
-  .glass-dock .gallery-tour-btn { padding: 0 16px; }
 }
 
 /* Меню карточки: четыре пункта — компактнее, чтобы панель не упиралась в края блока */
@@ -4049,3 +3842,180 @@ html[data-theme="dark"] .card-menu { background: rgba(0, 0, 0, 0.40); }
 .card-menu-item:hover .card-menu-icon,
 .card-menu-item:focus-visible .card-menu-icon { transform: translateY(-1px) scale(1.06); }
 .card-menu-icon { transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+
+/* =====================================================================
+   SMART WIDGETS — телефонная версия карточки (≤ 780px)
+   Фото-виджет + лента миниатюр + виджет из двух страниц (характеристики / описание).
+   Вертикальное смахивание переключает страницы (логика в script.js → VStack).
+   На широком экране эти элементы скрыты, а обёртки не влияют на сетку.
+   ===================================================================== */
+.sw-photo, .sw-thumbs, .sw-dots, .sw-live { display: none; }
+.sw-info, .sw-viewport { display: contents; }
+.sw-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@media (max-width: 780px) {
+  .houses-catalog .property-card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "photo" "thumbs" "info";
+    gap: 10px;
+    padding: 12px;
+  }
+  .houses-catalog .property-card-photo,
+  .houses-catalog .property-card-gallery { display: none; }
+
+  /* ---- общие свойства виджетов ---- */
+  .sw-photo, .sw-info {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    touch-action: none;                  /* вертикальный жест принадлежит виджету */
+    -webkit-user-select: none; user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+  }
+  .sw-photo:focus-visible, .sw-info:focus-visible { box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.65); }
+  .sw-viewport { position: relative; overflow: hidden; }
+  .sw-slide { visibility: hidden; will-change: transform, opacity; backface-visibility: hidden; }
+  .sw-slide.is-cur, .sw-slide.is-inc { visibility: visible; }
+  .sw-slide.is-inc { z-index: 1; }
+
+  /* ---- фото ---- */
+  .sw-photo {
+    grid-area: photo;
+    display: block;
+    aspect-ratio: 4 / 3;
+    background: #e4e4e9;
+  }
+  html[data-theme="dark"] .sw-photo { background: #2c2c2e; }
+  .sw-photo .sw-viewport { position: absolute; inset: 0; display: block; }
+  .sw-photo .sw-slide { position: absolute; inset: 0; }
+  .sw-photo .sw-slide img {
+    width: 100%; height: 100%;
+    object-fit: cover; display: block;
+    pointer-events: none; -webkit-user-drag: none;
+  }
+
+  /* ---- лента миниатюр ---- */
+  .sw-thumbs {
+    grid-area: thumbs;
+    display: flex;
+    gap: 6px;
+    padding: 6px 6px 8px;
+    margin: 0 -4px;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    overscroll-behavior-x: contain;
+  }
+  .sw-thumbs::-webkit-scrollbar { display: none; }
+  .sw-thumbs:empty { display: none; }
+  .sw-thumb {
+    --sw-ring: #1d1d1f;
+    flex: 0 0 auto;
+    width: 62px; height: 46px;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    opacity: 0.62;
+    scroll-snap-align: center;
+    transition: opacity 0.25s ease, box-shadow 0.25s ease, transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  html[data-theme="dark"] .sw-thumb { --sw-ring: #ffffff; }
+  .sw-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .sw-thumb.is-active { opacity: 1; transform: scale(1.05); box-shadow: 0 0 0 2px var(--sw-ring); }
+  .sw-thumb:focus-visible { outline: 2px solid #0a84ff; outline-offset: 2px; }
+
+  /* ---- виджет «характеристики / описание» ---- */
+  .sw-info {
+    grid-area: info;
+    display: block;
+    background: #ffffff;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  }
+  html[data-theme="dark"] .sw-info { background: #2c2c2e; box-shadow: none; }
+  .sw-info .sw-viewport { display: grid; }
+  .sw-info .sw-slide { grid-area: 1 / 1; min-width: 0; box-sizing: border-box; }
+  .houses-catalog .sw-info .property-card-info {
+    height: auto; max-height: none;
+    padding: 16px 34px 18px 16px;
+    gap: 10px;
+  }
+  .houses-catalog .sw-info .property-card-price { font-size: 26px; margin: 0 0 4px; }
+  .houses-catalog .sw-info .property-card-facts { gap: 9px; justify-content: flex-start; }
+  .houses-catalog .sw-info .property-card-desc-col {
+    display: block;
+    height: auto; max-height: 292px;
+    padding: 16px 34px 0 16px;
+    border: 0;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(#000 76%, transparent);
+    mask-image: linear-gradient(#000 76%, transparent);
+  }
+  .houses-catalog .sw-info .property-card-desc-wrap { display: block; height: auto; max-height: none; overflow: visible; }
+  .houses-catalog .sw-info .property-card-desc-wrap p { font-size: 13.5px; line-height: 1.5; margin: 0 0 9px; }
+
+  /* ---- индикатор-точки (справа по центру) ---- */
+  .sw-dots {
+    display: block;
+    position: absolute;
+    right: 8px; top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    padding: 5px 4px;
+    border-radius: 999px;
+    pointer-events: none;
+    color: #ffffff;
+  }
+  .sw-photo .sw-dots {
+    background: rgba(0, 0, 0, 0.30);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  }
+  .sw-info .sw-dots { right: 10px; padding: 4px 3px; color: #1d1d1f; pointer-events: auto; }
+  html[data-theme="dark"] .sw-info .sw-dots { color: #ffffff; }
+  .sw-dots-win { overflow: hidden; width: 11px; }
+  .sw-dots-col { display: flex; flex-direction: column; transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
+  .sw-dot {
+    width: 11px; height: 11px;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+  }
+  .sw-dot::before {
+    content: "";
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0.45;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+  }
+  .sw-dot.is-active::before { opacity: 1; transform: scale(1.35); }
+  .sw-dot.is-edge::before { transform: scale(0.65); opacity: 0.3; }
+  .sw-dot.is-out::before { opacity: 0; }
+}
+
+@media (max-width: 780px) and (prefers-reduced-motion: reduce) {
+  .sw-thumb, .sw-dot::before, .sw-dots-col { transition: none; }
+}
+
+
+/* Несколько объявлений на странице «Дома» и «Избранное» — столбиком с промежутком */
+.houses-catalog .catalog-inner { display: flex; flex-direction: column; gap: 16px; }
+
+
+/* Фикс (телефон): кнопки «На карте / Скачать PDF / Помеченные» сжимались до ширины ~80px,
+   и текст ломался по буквам. Теперь кнопки не сжимаются ниже ширины своего текста и переносятся на новую строку. */
+@media (max-width: 860px) {
+  html .page-listing .glass-dock .listing-actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  html .page-listing .glass-dock .listing-actions > .map-btn-listing,
+  html .page-listing .glass-dock .listing-actions > .action-btn-primary,
+  html .page-listing .glass-dock .listing-actions > .action-btn-secondary {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: max-content;
+    white-space: nowrap;
+  }
+}

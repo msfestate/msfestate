@@ -30,6 +30,13 @@ const i18n = {
     desc7: "На расстоянии около 20–24 км находятся Олайнские детские сады, средние школы, Олайнский механико-технологический колледж, Олайнская музыкальная и художественная школа, Олайнский Спортивный центр с бассейном, скейт-парками, катком и спортивным стадионом.",
     empty_apartments: "На этой странице ничего нет",
     nav_favorites: "Избранное",
+    unit_m2: "м²",
+    empty_home: "На этой странице ничего нет",
+    sw_photos: "Фотографии",
+    sw_photo_of: "Фото {n} из {t}",
+    sw_facts: "Цена и характеристики",
+    sw_desc: "Описание",
+    sw_page_of: "{name}, страница {n} из {t}",
     title_favorites: "MSFestate — Избранное",
     empty_favorites: "Здесь пока пусто",
     fav_btn: "Помеченные",
@@ -84,11 +91,7 @@ const i18n = {
     sheet_s7_text: "Объект рассчитан на формат постоянного или сезонного проживания в частном доме. Параметры: участок 632 м², жилая площадь 120 м², баня 10 м², гараж, терраса, печное отопление и камин. Подходит семьям, которым нужны отдельные комнаты и свой двор; тем, кто работает в Олайне или Риге и готов к ежедневным поездкам на авто; покупателям, которым важны регистрация в земельной книге и понятная структура объекта (дом + участок + баня). Ограничения: без автомобиля повседневная логистика сложнее; до полной городской инфраструктуры Олайне — около 20–24 км. Если нужен именно частный дом вне многоквартирной застройки, с участком и баней, в радиусе часа от Риги — локация соответствует этим критериям.",
     pdf_title: "Объект недвижимости",
     pdf_saving: "Создание PDF…",
-    narrate_title: "Презентация",
-    narrate_play: "Слушать",
-    narrate_stop: "Стоп",
     card_open: "Смотреть объект →",
-    tour_start: "Презентация"
   },
   en: {
     nav_apartments: "Apartments",
@@ -120,6 +123,13 @@ const i18n = {
     desc7: "About 20–24 km away: Olaine kindergartens, secondary schools, Olaine Mechanical and Technological College, Olaine Music and Art School, Olaine Sports Centre with swimming pool, skate parks, ice rink and sports stadium.",
     empty_apartments: "There is nothing on this page",
     nav_favorites: "Favorites",
+    unit_m2: "m²",
+    empty_home: "There is nothing on this page",
+    sw_photos: "Photos",
+    sw_photo_of: "Photo {n} of {t}",
+    sw_facts: "Price and details",
+    sw_desc: "Description",
+    sw_page_of: "{name}, page {n} of {t}",
     title_favorites: "MSFestate — Favorites",
     empty_favorites: "Nothing here yet",
     fav_btn: "Marked",
@@ -174,11 +184,7 @@ const i18n = {
     sheet_s7_text: "The property is for permanent or seasonal living in a private house. Specs: 632 m² plot, 120 m² living area, 10 m² sauna, garage, terrace, stove heating and fireplace. Suitable for households that need separate rooms and a private yard; for people working in Olaine or Riga who accept daily car commuting; for buyers who need Land Register registration and a clear asset structure (house + plot + sauna). Constraint: without a car, daily logistics are harder; full town services in Olaine are about 20–24 km away. If the requirement is a private house outside apartment blocks, with land and sauna, within about an hour of Riga — this location matches those criteria.",
     pdf_title: "Property listing",
     pdf_saving: "Creating PDF…",
-    narrate_title: "Presentation",
-    narrate_play: "Listen",
-    narrate_stop: "Stop",
     card_open: "View property →",
-    tour_start: "Presentation"
   },
   lv: {
     nav_apartments: "Dzīvokļi",
@@ -210,6 +216,13 @@ const i18n = {
     desc7: "Ap 20–24 km attālumā: Olaines bērnudārzi, vidusskolas, Olaines Mehānikas un tehnoloģijas koledža, Olaines Mūzikas un mākslas skola, Olaines Sporta centrs ar baseinu, skeitparkiem, slidotavu un sporta stadionu.",
     empty_apartments: "Šajā lapā nekā nav",
     nav_favorites: "Izlase",
+    unit_m2: "m²",
+    empty_home: "Šajā lapā nekā nav",
+    sw_photos: "Fotogrāfijas",
+    sw_photo_of: "Foto {n} no {t}",
+    sw_facts: "Cena un raksturojums",
+    sw_desc: "Apraksts",
+    sw_page_of: "{name}, {n}. lapa no {t}",
     title_favorites: "MSFestate — Izlase",
     empty_favorites: "Šeit vēl nekā nav",
     fav_btn: "Atzīmētie",
@@ -264,13 +277,87 @@ const i18n = {
     sheet_s7_text: "Objekts ir pastāvīgai vai sezonālai dzīvei privātmājā. Parametri: zemes gabals 632 m², dzīvojamā platība 120 m², pirts 10 m², garāža, terase, krāsns apkure un kamīns. Piemērots mājsaimniecībām, kam vajag atsevišķas istabas un savu pagalmu; cilvēkiem, kas strādā Olainē vai Rīgā un ir gatavi ikdienas braucieniem ar auto; pircējiem, kam svarīga Zemesgrāmatas reģistrācija un skaidra objekta struktūra (māja + zeme + pirts). Ierobežojums: bez auto ikdienas loģistika ir grūtāka; pilna pilsētas infrastruktūra Olainē ir ap 20–24 km. Ja vajadzīga privātmāja ārpus daudzdzīvokļu apbūves, ar zemi un pirti, ap stundu no Rīgas — lokācija atbilst šiem kritērijiem.",
     pdf_title: "Nekustamā īpašuma objekts",
     pdf_saving: "Veido PDF…",
-    narrate_title: "Prezentācija",
-    narrate_play: "Klausīties",
-    narrate_stop: "Stop",
     card_open: "Skatīt objektu →",
-    tour_start: "Prezentācija"
   }
 };
+
+/* ===== Профили объектов =====
+   Первое объявление (tulpe24) — исходные тексты. Второе (tulpe25) — полная копия с другими значениями:
+   тексты получаются из тех же переводов заменой значений плюс собственные формулировки (override).
+   • на карточках (страницы «Дома» и «Избранное») используются ключи с префиксом l2_
+   • на странице самого объекта tulpe25 тексты подменяются прямо в i18n (и в подписях к фото) */
+var LISTING_PROFILES = {
+  tulpe25: {
+    pdf: "Ozolu-8-Jaunolaine",
+    rules: [
+      [/Tulpe 24/g, "Ozolu iela 8"],
+      [/Rājumos/g, "Jaunolainē"],
+      [/Rājumi/g, "Jaunolaine"],
+      [/Rajumi/g, "Jaunolaine"],
+      [/Раюми/g, "Яунолайне"],
+      [/632 (м²|m²)/g, "910 $1"],
+      [/120 (м²|m²)/g, "142 $1"],
+      [/(^|[^\d–.])10 (м²|m²)/g, function (m, p, u) { return p + "12 " + u; }],
+      [/40 500/g, "52 900"],
+      [/\b3 (комнаты|rooms|istabas)/g, "4 $1"]
+    ],
+    override: {
+      ru: {
+        desc1: "Продаётся современный двухэтажный жилой дом с гаражом, террасой и баней в Яунолайне, Олайнской волости, в Олайнском крае.",
+        includes_list: "Земельный участок — 910 м²<br>Жилой дом с гаражом и террасой — 142 м²<br>Баня — 12 м²",
+        desc3: "В жилом доме на первом этаже расположены кухня-гостиная и две комнаты с выходом на террасу, на втором этаже — две спальни",
+        features: "— фундамент из железобетонных блоков, перекрытия из железобетона<br>— установлены пластиковые стеклопакеты<br>— подключение электричества от АО \"Latvenergo\"<br>— водоснабжение: центральное, бойлер для подогрева воды<br>— отопление: камин и тёплые полы",
+        amenities_val: "Баня, Гараж, Терраса, Камин, Тёплые полы"
+      },
+      en: {
+        desc1: "For sale: modern two-storey residential house with garage, terrace and sauna in Jaunolaine, Olaine parish, Olaine municipality.",
+        includes_list: "Land plot — 910 m²<br>Residential house with garage and terrace — 142 m²<br>Sauna — 12 m²",
+        desc3: "On the ground floor there are a kitchen-living room and two rooms with access to the terrace; on the second floor — two bedrooms",
+        features: "— foundation of reinforced concrete blocks, reinforced concrete floors<br>— plastic double-glazed windows installed<br>— electricity connected from AS \"Latvenergo\"<br>— water supply: central, boiler for heating water<br>— heating: fireplace and underfloor heating",
+        amenities_val: "Sauna, Garage, Terrace, Fireplace, Underfloor heating"
+      },
+      lv: {
+        desc1: "Pārdod modernu divstāvu dzīvojamo māju ar garāžu, terasi un pirti Jaunolainē, Olaines pagastā, Olaines novadā.",
+        includes_list: "Zemes gabals — 910 m²<br>Dzīvojamā māja ar garāžu un terasi — 142 m²<br>Pirts — 12 m²",
+        desc3: "Dzīvojamās mājas pirmajā stāvā atrodas virtuve-viesistaba un divas istabas ar izeju uz terasi, otrajā stāvā — divas guļamistabas",
+        features: "— dzelzsbetona bloku pamati, dzelzsbetona pārsegumi<br>— uzstādīti plastmasas stikla pakešu logi<br>— elektroenerģijas pieslēgums no AS \"Latvenergo\"<br>— ūdensapgāde: centralizēta, boileris ūdens uzsildīšanai<br>— apkure: kamīns un siltās grīdas",
+        amenities_val: "Pirts, Garāža, Terase, Kamīns, Siltās grīdas"
+      }
+    }
+  }
+};
+var LISTING_CARD_KEYS = ["city_parish_val", "district_val", "amenities_val", "desc1", "desc2", "includes", "includes_list", "desc3", "features", "desc4", "desc5", "desc6", "desc7"];
+
+function listingTx(profile, str) {
+  if (typeof str !== "string") return str;
+  profile.rules.forEach(function (r) { str = str.replace(r[0], r[1]); });
+  return str;
+}
+function listingTxDeep(profile, obj) {
+  if (!obj || typeof obj !== "object") return;
+  Object.keys(obj).forEach(function (k) {
+    if (typeof obj[k] === "string") obj[k] = listingTx(profile, obj[k]);
+    else listingTxDeep(profile, obj[k]);
+  });
+}
+(function applyListingProfiles() {
+  var current = (document.body && document.body.dataset.listing) || "";
+  Object.keys(LISTING_PROFILES).forEach(function (id) {
+    var prof = LISTING_PROFILES[id];
+    ["ru", "en", "lv"].forEach(function (lang) {
+      var dict = i18n[lang], ov = prof.override[lang] || {};
+      // ключи для карточек второго объекта (l2_…)
+      LISTING_CARD_KEYS.forEach(function (k) {
+        dict["l2_" + k] = (ov[k] !== undefined) ? ov[k] : listingTx(prof, dict[k]);
+      });
+      // на странице объекта — подмена прямо в переводах
+      if (current === id) {
+        Object.keys(dict).forEach(function (k) { if (k.indexOf("l2_") !== 0) dict[k] = listingTx(prof, dict[k]); });
+        Object.keys(ov).forEach(function (k) { dict[k] = ov[k]; });
+      }
+    });
+  });
+})();
 
 function currentLang() {
   try {
@@ -440,13 +527,8 @@ function setLanguage(lang, noAnim) {
   } catch (e) {}
   var page = (document.body && document.body.dataset.page) || "home";
   var titleKey = "title_" + page;
-  if (i18n[lang] && i18n[lang][titleKey]) document.title = i18n[lang][titleKey];
-  // Keep Listen/Stop label consistent (safe if narration not yet initialized)
-  try {
-    if (typeof updatePlayButtonLabel === "function" && typeof narratePlaying !== "undefined") {
-      updatePlayButtonLabel(!!narratePlaying);
-    }
-  } catch (e) {}
+  var isListing = !!(document.body && document.body.dataset.listing);
+  if (!isListing && i18n[lang] && i18n[lang][titleKey]) document.title = i18n[lang][titleKey];
   if (document.body && !noAnim) setTimeout(function () { document.body.classList.remove("lang-animating"); }, 480);
 }
 
@@ -847,53 +929,35 @@ function toggleSlideshow() {
 function openLightbox(index) {
   if (!lightbox || !photos.length || !lbImg) return;
   stopSlideshow();
-  if (typeof stopNarration === "function") stopNarration();
-  if (typeof hideNarratePanel === "function") hideNarratePanel();
   currentIndex = ((index % photos.length) + photos.length) % photos.length;
   lbImg.src = photos[currentIndex];
-  updateCounter();
   renderPins(currentIndex);
   lightbox.classList.add("open");
   lightbox.setAttribute("aria-hidden", "false");
+  updateCounter();   // после добавления класса open — иначе счётчик в лайтбоксе пустой при открытии
   document.body.style.overflow = "hidden";
 }
 function closeLightbox() {
   if (!lightbox) return;
-  if (typeof stopNarration === "function") stopNarration();
-  if (typeof hideNarratePanel === "function") hideNarratePanel();
   lightbox.classList.remove("open");
   lightbox.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
 }
 function showNext() {
   if (!lbImg || !photos.length) return;
-  const wasNarrating = typeof narratePlaying !== "undefined" && narratePlaying;
-  if (typeof stopNarration === "function") stopNarration();
   currentIndex = (currentIndex + 1) % photos.length;
   lbImg.src = photos[currentIndex];
   updateCounter();
   renderPins(currentIndex);
   if (galleryMode === "focus") setFocusMain(currentIndex);
-  const panel = document.getElementById("lbNarrate");
-  if (panel && panel.classList.contains("open") && typeof showNarratePanel === "function") {
-    showNarratePanel(currentIndex);
-  }
-  if (wasNarrating && typeof speakNarration === "function") speakNarration(currentIndex);
 }
 function showPrev() {
   if (!lbImg || !photos.length) return;
-  const wasNarrating = typeof narratePlaying !== "undefined" && narratePlaying;
-  if (typeof stopNarration === "function") stopNarration();
   currentIndex = (currentIndex - 1 + photos.length) % photos.length;
   lbImg.src = photos[currentIndex];
   updateCounter();
   renderPins(currentIndex);
   if (galleryMode === "focus") setFocusMain(currentIndex);
-  const panel = document.getElementById("lbNarrate");
-  if (panel && panel.classList.contains("open") && typeof showNarratePanel === "function") {
-    showNarratePanel(currentIndex);
-  }
-  if (wasNarrating && typeof speakNarration === "function") speakNarration(currentIndex);
 }
 
 document.querySelectorAll(".photo").forEach(el => {
@@ -926,6 +990,7 @@ if (lightbox && document.getElementById("lbClose")) {
   if (lbPrevEl) lbPrevEl.addEventListener("click", showPrev);
   lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
   document.addEventListener("keydown", e => {
+    if (fsViewer && fsViewer.classList.contains("open")) return;   // в полноэкранном режиме стрелки обрабатывает отдельный обработчик
     if (!lightbox.classList.contains("open")) {
       if (e.key === "ArrowRight") galleryNext();
       if (e.key === "ArrowLeft") galleryPrev();
@@ -937,6 +1002,7 @@ if (lightbox && document.getElementById("lbClose")) {
   });
 } else {
   document.addEventListener("keydown", e => {
+    if (fsViewer && fsViewer.classList.contains("open")) return;
     if (e.key === "ArrowRight") galleryNext();
     if (e.key === "ArrowLeft") galleryPrev();
   });
@@ -1078,7 +1144,7 @@ document.addEventListener("keydown", e => {
 function savePdf() {
   var lang = (typeof currentLang === "function" ? currentLang() : "ru");
   var code = (lang === "en" || lang === "lv") ? lang : "ru";
-  window.open("Tulpe-24-Rajumi-" + code + ".pdf", "_blank", "noopener,noreferrer");
+  window.open(((document.body && document.body.dataset.pdf) || "Tulpe-24-Rajumi") + "-" + code + ".pdf", "_blank", "noopener,noreferrer");
 }
 
 const saveBtn = document.getElementById("btnSavePdf");
@@ -1106,11 +1172,10 @@ if (saveBtn) {
     return location.protocol === "http:" || location.protocol === "https:";
   }
   function openWin(url) {
-    const w = window.open(url, "_blank", "noopener,noreferrer,width=640,height=720");
-    if (!w) {
-      // popup blocked — navigate same tab as last resort
-      location.href = url;
-    }
+    // С "noopener" window.open всегда возвращает null — поэтому по результату блокировку попапа не определить.
+    // Открываем без noopener и вручную обрываем связь с окном.
+    const w = window.open(url, "_blank", "width=640,height=720");
+    if (w) { try { w.opener = null; } catch (e) {} }
   }
   async function copyText(str) {
     try {
@@ -1164,174 +1229,6 @@ if (saveBtn) {
   });
 })();
 
-// ===== Site assistant =====
-function initAssistant() {
-  const fab = document.getElementById("assistantFab");
-  const panel = document.getElementById("assistantPanel");
-  const closeBtn = document.getElementById("assistantClose");
-  const messages = document.getElementById("assistantMessages");
-  const input = document.getElementById("assistantInput");
-  const sendBtn = document.getElementById("assistantSend");
-  if (!fab || !panel || !messages) return;
-
-  function t(key) {
-    const lang = (typeof currentLang === "function" ? currentLang() : "ru");
-    return (i18n[lang] && i18n[lang][key]) || (i18n.ru && i18n.ru[key]) || key;
-  }
-  function langWiki() {
-    const lang = (typeof currentLang === "function" ? currentLang() : "ru");
-    if (lang === "en") return "en";
-    if (lang === "lv") return "lv";
-    return "ru";
-  }
-  function addMsg(text, who) {
-    const div = document.createElement("div");
-    div.className = "assistant-msg " + who;
-    div.textContent = text;
-    messages.appendChild(div);
-    messages.scrollTop = messages.scrollHeight;
-    return div;
-  }
-  function searchButtons(query) {
-    const wrap = document.createElement("div");
-    wrap.className = "assistant-actions";
-    const q = encodeURIComponent(query);
-    const g = document.createElement("a");
-    g.href = "https://www.google.com/search?q=" + q;
-    g.target = "_blank";
-    g.rel = "noopener noreferrer";
-    g.textContent = t("asst_search_g");
-    const d = document.createElement("a");
-    d.href = "https://duckduckgo.com/?q=" + q;
-    d.target = "_blank";
-    d.rel = "noopener noreferrer";
-    d.textContent = t("asst_search_ddg");
-    wrap.appendChild(g);
-    wrap.appendChild(d);
-    return wrap;
-  }
-  const knowledge = [
-    { keys: ["дорог", "road", "ceļ", "трасс", "a8", "подъезд", "транспорт", "auto", "машин"],
-      ru: "Основной транспорт — автомобиль. Выезд к Риге и Елгаве по региональным дорогам (ориентир трасса A8 и район Петерниеки). До Риги примерно 40–50 минут вне часа пик, до Олайне около 20–30 минут. В посёлке дороги поддерживают, зимой чистят. Общественный транспорт есть, но рейсов меньше, чем в городе.",
-      en: "Main transport is by car. Access toward Riga and Jelgava via regional roads (A8 / Pēternieki). About 40–50 min to Riga off-peak, 20–30 min to Olaine. Roads are maintained and cleared in winter.",
-      lv: "Galvenais transports ir auto. Piekļuve Rīgas un Jelgavas virzienā (A8 / Pēternieki). Līdz Rīgai ap 40–50 min., līdz Olainei ap 20–30 min. Ceļi ziemā tiek tīrīti." },
-    { keys: ["цена", "price", "cena", "стоимость", "сколько", "€", "euro"],
-      ru: "Цена объекта: 40 500 €. Адрес: Tulpe 24, Rājumi.",
-      en: "Asking price: 40 500 €. Address: Tulpe 24, Rājumi.",
-      lv: "Cena: 40 500 €. Adrese: Tulpe 24, Rājumi." },
-    { keys: ["площад", "area", "platīb", "м²", "m2", "комнат", "room", "istab"],
-      ru: "Жилая площадь 120 м², 3 комнаты, 2 этажа. Участок 632 м². Баня 10 м².",
-      en: "Living area 120 m², 3 rooms, 2 floors. Plot 632 m². Sauna 10 m².",
-      lv: "Dzīvojamā platība 120 m², 3 istabas, 2 stāvi. Zeme 632 m². Pirts 10 m²." },
-    { keys: ["бан", "sauna", "pirts", "гараж", "garage", "garāž", "отопл", "heat", "камин", "fireplace"],
-      ru: "Есть баня (10 м²), гараж, терраса. Отопление: камин и дровяная печь. Горячая вода — бойлер, вода из скважины. Электричество — Latvenergo.",
-      en: "Sauna (10 m²), garage, terrace. Heating: fireplace and wood stove. Boiler + well water. Electricity: Latvenergo.",
-      lv: "Pirts (10 m²), garāža, terase. Apkure: kamīns un malkas krāsns. Boileris un aka. Elektrība: Latvenergo." },
-    { keys: ["олайн", "olaine", "школ", "school", "магазин", "shop", "veikal", "инфраструкт"],
-      ru: "До Олайне около 20–24 км: школы, сады, колледж, спортцентр с бассейном. В посёлке и рядом — магазин, кафе, остановка транспорта.",
-      en: "Olaine ~20–24 km: schools, college, sports centre with pool. Nearby: shop, café, bus stop.",
-      lv: "Olaine ap 20–24 km: skolas, koledža, sporta centrs. Netālu: veikals, kafejnīca, pietura." },
-    { keys: ["где", "адрес", "address", "adrese", "rajumi", "раюм", "располож", "location"],
-      ru: "Адрес: Tulpe 24, посёлок Rājumi, Олайнская волость, Олайнский край, Латвия. До Риги около 40 км на юг.",
-      en: "Address: Tulpe 24, Rājumi, Olaine parish, Latvia. About 40 km south of Riga.",
-      lv: "Adrese: Tulpe 24, Rājumi, Olaines pagasts, Latvija. Ap 40 km no Rīgas." },
-    { keys: ["климат", "погод", "weather", "ziema", "зим", "лето"],
-      ru: "Умеренный климат центральной Латвии. Лето обычно +18…+25 °C, зимой снег, дороги чистят.",
-      en: "Temperate climate. Summer often +18…+25 °C; winter snow; roads cleared.",
-      lv: "Mērens klimats. Vasara +18…+25 °C; ziemā sniegs, ceļi tiek tīrīti." }
-  ];
-  function localAnswer(q) {
-    const s = q.toLowerCase();
-    const lang = (typeof currentLang === "function" ? currentLang() : "ru");
-    for (const row of knowledge) {
-      if (row.keys.some(k => s.includes(k))) return row[lang] || row.ru;
-    }
-    return null;
-  }
-  async function wikiSummary(topic) {
-    const wl = langWiki();
-    const url = "https://" + wl + ".wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(topic);
-    const res = await fetch(url);
-    if (!res.ok) throw new Error("wiki");
-    const data = await res.json();
-    const extract = data.extract || "";
-    const link = (data.content_urls && data.content_urls.desktop && data.content_urls.desktop.page) || ("https://" + wl + ".wikipedia.org");
-    return { extract: extract.slice(0, 600) + (extract.length > 600 ? "…" : ""), link };
-  }
-  function wikiTopic(q) {
-    const s = q.toLowerCase();
-    if (s.includes("олайн") || s.includes("olaine")) return { ru: "Олайне", en: "Olaine", lv: "Olaine" };
-    if (s.includes("риг") || s.includes("riga") || s.includes("rīg")) return { ru: "Рига", en: "Riga", lv: "Rīga" };
-    if (s.includes("латви") || s.includes("latvi")) return { ru: "Латвия", en: "Latvia", lv: "Latvija" };
-    if (s.includes("елгав") || s.includes("jelgav")) return { ru: "Елгава", en: "Jelgava", lv: "Jelgava" };
-    return null;
-  }
-  async function handleQuestion(raw) {
-    const q = raw.trim();
-    if (!q) return;
-    addMsg(q, "user");
-    const searchQ = q + " Rājumi Olaine Latvia";
-    const local = localAnswer(q);
-    if (local) {
-      const box = addMsg(local, "bot");
-      box.appendChild(searchButtons(searchQ));
-      return;
-    }
-    const topicMap = wikiTopic(q);
-    if (topicMap) {
-      const thinking = addMsg(t("asst_thinking"), "bot");
-      try {
-        const lang = (typeof currentLang === "function" ? currentLang() : "ru");
-        const w = await wikiSummary(topicMap[lang] || topicMap.en);
-        thinking.textContent = w.extract || t("asst_wiki_fail");
-        const actions = searchButtons(searchQ);
-        const wa = document.createElement("a");
-        wa.href = w.link; wa.target = "_blank"; wa.rel = "noopener noreferrer";
-        wa.textContent = t("asst_wiki");
-        actions.appendChild(wa);
-        thinking.appendChild(actions);
-      } catch (e) {
-        thinking.textContent = t("asst_wiki_fail");
-        thinking.appendChild(searchButtons(searchQ));
-      }
-      return;
-    }
-    const box = addMsg(t("asst_no_match"), "bot");
-    box.appendChild(searchButtons(searchQ));
-  }
-  function openPanel() {
-    panel.classList.add("open");
-    panel.setAttribute("aria-hidden", "false");
-    if (!messages.dataset.ready) {
-      addMsg(t("asst_hello"), "bot");
-      messages.dataset.ready = "1";
-    }
-    if (input) input.focus();
-  }
-  function closePanel() {
-    panel.classList.remove("open");
-    panel.setAttribute("aria-hidden", "true");
-  }
-  fab.addEventListener("click", function () {
-    if (panel.classList.contains("open")) closePanel();
-    else openPanel();
-  });
-  if (closeBtn) closeBtn.addEventListener("click", closePanel);
-  if (sendBtn) sendBtn.addEventListener("click", function () {
-    const v = input.value;
-    input.value = "";
-    handleQuestion(v);
-  });
-  if (input) input.addEventListener("keydown", function (e) {
-    if (e.key === "Enter") {
-      e.preventDefault();
-      const v = input.value;
-      input.value = "";
-      handleQuestion(v);
-    }
-  });
-}
-// Assistant UI removed
 
 /* ===== Enhanced motion helpers ===== */
 (function () {
@@ -1389,328 +1286,6 @@ function initAssistant() {
     });
   });
 })();
-
-
-// ===== Photo narration (facts from listing + visible on photo only) =====
-const photoNarrations = {
-  0: {
-    title: { ru: "Дом снаружи", en: "House exterior", lv: "Māja no ārpuses" },
-    ru: "Внешний вид дома по адресу Tulpe 24, посёлок Rājumi, Олайнская волость. Утеплённый деревянный каркасный двухэтажный жилой дом. На снимке — светлый фасад, двускатная крыша, окна первого и второго этажа, газон и цветник. Жилая площадь 120 м², участок 632 м². Цена 40 500 евро. Объект зарегистрирован в земельной книге.",
-    en: "Exterior of the house at Tulpe 24, Rājumi, Olaine parish. Insulated wooden-frame two-storey residential house. The photo shows a light façade, pitched roof, ground- and upper-floor windows, lawn and flower bed. Living area 120 m², plot 632 m². Price 40 500 euros. Registered in the Land Register.",
-    lv: "Mājas ārpuse adresē Tulpe 24, Rājumi, Olaines pagasts. Siltināta koka karkasa divstāvu dzīvojamā māja. Foto: gaiša fasāde, divslīpju jumts, logi, zāliens un puķu dobe. Dzīvojamā platība 120 m², zeme 632 m². Cena 40 500 eiro. Reģistrēts zemesgrāmatā."
-  },
-  1: {
-    title: { ru: "Фасад и вход", en: "Façade and entrance", lv: "Fasāde un ieeja" },
-    ru: "Фасад со стороны входа: крыльцо, дверь, окна, живая изгородь. Дом на бетонном фундаменте, установлены пластиковые стеклопакеты. Электричество подключено от АО «Latvenergo». Рядом видна соседняя частная застройка посёлка.",
-    en: "Entrance façade: porch, door, windows and hedges. Concrete foundation, PVC double-glazed windows. Electricity from Latvenergo. Neighbouring private houses of the village are visible.",
-    lv: "Ieejas fasāde: lieveņš, durvis, logi, dzīvžogi. Betona pamati, PVC stikla pakešu logi. Elektrība no Latvenergo. Redzama kaimiņu privātā apbūve."
-  },
-  2: {
-    title: { ru: "Вид сзади", en: "Rear view", lv: "Skats no aizmugures" },
-    ru: "Вид дома сзади: металлическая кровля, окна второго этажа, часть участка. По описанию вся территория огорожена забором. На фото виден забор и зелень на участке.",
-    en: "Rear view: metal roofing, upper-floor windows, part of the plot. According to the listing the territory is fully fenced. The photo shows the fence and greenery.",
-    lv: "Skats no aizmugures: metāla jumts, otrā stāva logi, daļa zemes. Pēc apraksta teritorija ir iežogota. Foto redzams žogs un apstādījumi."
-  },
-  3: {
-    title: { ru: "Летняя кухня", en: "Summer kitchen", lv: "Vasaras virtuve" },
-    ru: "Хозяйственная постройка на участке с открытой летней кухней под навесом: мойка, шкафы, столешница. Участок 632 м². В посёлке и рядом есть продуктовый магазин, кафе и остановка транспорта.",
-    en: "Outbuilding with an open summer kitchen under a canopy: sink, cabinets, worktop. Plot 632 m². Nearby: grocery store, café and a public transport stop.",
-    lv: "Saimniecības ēka ar atklātu vasaras virtuvi zem nojumes: izlietne, skapīši. Zeme 632 m². Netālu: veikals, kafejnīca un pietura."
-  },
-  4: {
-    title: { ru: "Баня", en: "Sauna", lv: "Pirts" },
-    ru: "Интерьер бани: деревянная отделка, полки, каменка с камнями и трубой. По описанию баня около 10 м² и входит в состав объекта вместе с домом и участком.",
-    en: "Sauna interior: wood finish, benches, stove with stones and a flue. The listing states the sauna is about 10 m² and is part of the property with the house and plot.",
-    lv: "Pirts interjers: koka apdare, soli, krāsns ar akmeņiem un skursteni. Pēc apraksta pirts ap 10 m² un ietilpst īpašumā."
-  },
-  5: {
-    title: { ru: "Душевая", en: "Shower room", lv: "Dušas telpa" },
-    ru: "Помещение с душем: светлая деревянная обшивка стен и потолка, смеситель, окно, скамья. Горячая вода — от бойлера; источник водоснабжения по описанию — скважина.",
-    en: "Shower room: light wood wall and ceiling panelling, mixer, window, bench. Hot water from a boiler; water supply according to the listing is a well.",
-    lv: "Dušas telpa: gaiša koka apdare, maisītājs, logs, sols. Karstais ūdens no boileri; ūdens apgāde pēc apraksta — aka."
-  },
-  6: {
-    title: { ru: "Коридор у бани", en: "Corridor by the sauna", lv: "Koridors pie pirts" },
-    ru: "Узкий коридор с бойлером на стене, полками и дверью в смежное помещение. Здесь видна часть инженерного оборудования для подогрева воды.",
-    en: "Narrow corridor with a wall-mounted boiler, shelves and a door to the next room. Part of the water-heating equipment is visible.",
-    lv: "Šaurs koridors ar boileru pie sienas, plauktiem un durvīm. Redzama ūdens sildīšanas iekārta."
-  },
-  7: {
-    title: { ru: "Туалет", en: "Toilet", lv: "Tualete" },
-    ru: "Компактный туалет: унитаз, отделка стен плитами OSB и панели с рисунком. Дом — три комнаты, два этажа; отопление по описанию — камин и дровяная печь.",
-    en: "Compact toilet: WC, OSB wall boards and patterned panels. The house has three rooms and two floors; heating per listing is fireplace and wood stove.",
-    lv: "Kompakta tualete: pods, OSB un paneļi ar rakstu. Mājā trīs istabas, divi stāvi; apkure — kamīns un malkas krāsns."
-  },
-  8: {
-    title: { ru: "Гостиная с камином", en: "Living room with fireplace", lv: "Istaba ar kamīnu" },
-    ru: "Комната первого этажа: кирпичный камин, деревянная обшивка стен и потолка, диван, стол. На первом этаже две комнаты с выходом на террасу и кухня. Отопление — камин и дровяная печь.",
-    en: "Ground-floor room: brick fireplace, wood-clad walls and ceiling, sofa, table. Ground floor has two rooms with terrace access and a kitchen. Heating: fireplace and wood stove.",
-    lv: "Pirmā stāva istaba: ķieģeļu kamīns, koka apdare, dīvāns, galds. Pirmajā stāvā divas istabas ar izeju uz terasi un virtuve. Apkure: kamīns un malkas krāsns."
-  },
-  9: {
-    title: { ru: "Камин", en: "Fireplace", lv: "Kamīns" },
-    ru: "Крупный план кирпичного камина с дровами в топке. По описанию отопление дома — камин и дровяная печь.",
-    en: "Close-up of the brick fireplace with firewood in the firebox. Per the listing, heating is fireplace and wood-burning stove.",
-    lv: "Ķieģeļu kamīna tuvplāns ar malku kurtuvē. Pēc apraksta apkure — kamīns un malkas krāsns."
-  },
-  10: {
-    title: { ru: "Комнаты первого этажа", en: "Ground-floor rooms", lv: "Pirmā stāva istabas" },
-    ru: "Общий вид связанных помещений первого этажа: зона с камином и вид в соседнюю комнату с кроватью. На первом этаже — две комнаты и кухня; перекрытия первого этажа — железобетонные.",
-    en: "Overview of connected ground-floor spaces: fireplace area and a view into the adjoining room with a bed. Ground floor: two rooms and kitchen; reinforced concrete floors on the ground level.",
-    lv: "Pirmā stāva telpu skats: zona ar kamīnu un skats uz blakus istabu ar gultu. Pirmajā stāvā divas istabas un virtuve; dzelzsbetona pārsegumi."
-  },
-  11: {
-    title: { ru: "Спальня", en: "Bedroom", lv: "Guļamistaba" },
-    ru: "Спальня: кровать, шкаф, окно с шторами. В доме три комнаты. До Олайне около 20–24 км — школы, детские сады, колледж, спортивный центр с бассейном.",
-    en: "Bedroom: bed, wardrobe, window with curtains. Three rooms in the house. About 20–24 km to Olaine — schools, kindergartens, college, sports centre with a pool.",
-    lv: "Guļamistaba: gulta, skapis, logs ar aizkariem. Mājā trīs istabas. Līdz Olainei ap 20–24 km — skolas, bērnudārzi, koledža, sporta centrs ar baseinu."
-  },
-  12: {
-    title: { ru: "Кухня", en: "Kitchen", lv: "Virtuve" },
-    ru: "Кухня: мойка, столешница, шкафы, окно, бытовая техника на снимке. Горячая вода — бойлер; вода — из скважины. Кухня на первом этаже.",
-    en: "Kitchen: sink, worktop, cabinets, window, appliances visible in the photo. Hot water from a boiler; water from a well. Kitchen is on the ground floor.",
-    lv: "Virtuve: izlietne, darba virsma, skapīši, logs, tehnika foto. Karstais ūdens — boileris; ūdens no akas. Virtuve pirmajā stāvā."
-  },
-  13: {
-    title: { ru: "Лестница", en: "Staircase", lv: "Kāpnes" },
-    ru: "Деревянная лестница на второй этаж, перила, окно на лестничной клетке. На втором этаже — одна комната.",
-    en: "Wooden staircase to the second floor, handrail, window on the stair landing. One room on the second floor.",
-    lv: "Koka kāpnes uz otro stāvu, margas, logs. Otrajā stāvā viena istaba."
-  },
-  14: {
-    title: { ru: "Спальня наверху", en: "Upper bedroom", lv: "Augšējā guļamistaba" },
-    ru: "Комната второго этажа под скатом крыши: кровать, два окна, светлые стены. На втором этаже по описанию одна комната.",
-    en: "Second-floor room under the roof slope: bed, two windows, light walls. Per the listing there is one room on the second floor.",
-    lv: "Otrā stāva istaba zem jumta slīpuma: gulta, divi logi, gaišas sienas. Pēc apraksta otrajā stāvā viena istaba."
-  },
-  15: {
-    title: { ru: "Комната наверху", en: "Upper room", lv: "Augšējā istaba" },
-    ru: "Верхний уровень: кровать, кресло, дверной проём, часть стены с отделкой. Второй этаж дома, всего три комнаты в объекте.",
-    en: "Upper level: bed, armchair, doorway, part of a finished wall. Second floor of the house; three rooms in total.",
-    lv: "Augšējais līmenis: gulta, atpūtas krēsls, durvju aila. Otrais stāvs; kopā trīs istabas."
-  },
-  16: {
-    title: { ru: "Мансарда", en: "Attic area", lv: "Mansards" },
-    ru: "Пространство под крышей: деревянная обшивка, кровать у окна, комод. Часть второго этажа каркасного дома.",
-    en: "Space under the roof: wood cladding, bed by the window, chest of drawers. Part of the second floor of the frame house.",
-    lv: "Telpa zem jumta: koka apdare, gulta pie loga, kumode. Karkasa mājas otrā stāva daļa."
-  },
-  17: {
-    title: { ru: "Терраса", en: "Terrace", lv: "Terase" },
-    ru: "Терраса с ограждением и вид на участок и соседние дома. Из комнат первого этажа есть выход на террасу. Участок 632 м², территория огорожена. Дом 120 м², баня 10 м², цена 40 500 евро.",
-    en: "Terrace with railing and a view of the plot and neighbouring houses. Ground-floor rooms have access to the terrace. Plot 632 m², fenced. House 120 m², sauna 10 m², price 40 500 euros.",
-    lv: "Terase ar margām un skats uz zemi un kaimiņu mājām. No pirmā stāva ir izeja uz terasi. Zeme 632 m², iežogota. Māja 120 m², pirts 10 m², cena 40 500 eiro."
-  }
-};
-
-var narratePlaying = false;
-var narrateUtterance = null;
-var narrateGen = 0; // ignores stale onend/onerror after cancel
-
-function getNarration(index) {
-  const row = photoNarrations[index];
-  if (!row) return null;
-  const lang = (typeof currentLang === "function" ? currentLang() : "ru");
-  return {
-    title: (row.title && (row.title[lang] || row.title.ru)) || "",
-    text: row[lang] || row.ru || ""
-  };
-}
-
-function updatePlayButtonLabel(playing) {
-  const btn = document.getElementById("lbPlay");
-  if (!btn) return;
-  const lang = (typeof currentLang === "function" ? currentLang() : "ru");
-  const label = btn.querySelector(".lb-play-label");
-  if (playing) {
-    btn.classList.add("is-playing");
-    if (label) label.textContent = (i18n[lang] && i18n[lang].narrate_stop) || "Стоп";
-  } else {
-    btn.classList.remove("is-playing");
-    if (label) label.textContent = (i18n[lang] && i18n[lang].narrate_play) || "Слушать";
-  }
-}
-
-function stopNarration() {
-  narrateGen += 1;
-  narratePlaying = false;
-  narrateUtterance = null;
-  try {
-    if (window.speechSynthesis) {
-      window.speechSynthesis.cancel();
-      // Chrome bug: cancel can leave synth stuck until resume
-      try {
-        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
-      } catch (e2) {}
-    }
-  } catch (e) {}
-  updatePlayButtonLabel(false);
-  // Keep presentation panel open — only the X button should close it
-}
-
-function showNarratePanel(index) {
-  const panel = document.getElementById("lbNarrate");
-  const body = document.getElementById("lbNarrateBody");
-  if (!panel || !body) return;
-  const data = getNarration(index);
-  if (!data) return;
-  body.innerHTML =
-    '<div class="narrate-photo-title">' + data.title + '</div>' +
-    '<div class="narrate-meta">' + (index + 1) + " / " + (photos.length || 18) + "</div>" +
-    "<p>" + data.text + "</p>";
-  panel.classList.add("open");
-  panel.setAttribute("aria-hidden", "false");
-}
-
-function hideNarratePanel() {
-  const panel = document.getElementById("lbNarrate");
-  if (!panel) return;
-  panel.classList.remove("open");
-  panel.setAttribute("aria-hidden", "true");
-}
-
-function pickCalmVoice(langCode) {
-  // Prefer natural / calm system voices per language when available
-  var voices = [];
-  try { voices = window.speechSynthesis.getVoices() || []; } catch (e) { return null; }
-  if (!voices.length) return null;
-  var prefix = (langCode || "ru").slice(0, 2).toLowerCase();
-  var scored = voices.map(function (v) {
-    var name = (v.name || "").toLowerCase();
-    var vl = (v.lang || "").toLowerCase();
-    var score = 0;
-    if (vl.indexOf(prefix) === 0) score += 50;
-    else if (vl.indexOf(prefix) !== -1) score += 20;
-    else return { v: v, score: -1 };
-    // Prefer premium / natural / neural voices (calmer, clearer)
-    if (/natural|neural|premium|enhanced|wavenet|studio|online/.test(name)) score += 30;
-    if (/google|microsoft|apple|samantha|daniel|karen|moira|tessa|serena|milena|yuri|pavel|irina/.test(name)) score += 15;
-    // Slight preference for female voices (often perceived as calmer for tours)
-    if (/female|woman|zira|susan|kate|natalia|milena|irina|samantha|karen|moira|tessa/.test(name)) score += 8;
-    // Avoid robotic / compact / novelty voices
-    if (/compact|robot|whisper|bad news|good news|bells|organ|zarvox|trinoids|boing/.test(name)) score -= 40;
-    if (v.localService) score += 3;
-    return { v: v, score: score };
-  }).filter(function (x) { return x.score >= 0; });
-  scored.sort(function (a, b) { return b.score - a.score; });
-  return scored.length ? scored[0].v : null;
-}
-
-function speakNarration(index) {
-  if (!window.speechSynthesis) { showNarratePanel(index); return; }
-  stopNarration();
-  const data = getNarration(index);
-  if (!data || !data.text) {
-    showNarratePanel(index);
-    return;
-  }
-  showNarratePanel(index);
-  const lang = (typeof currentLang === "function" ? currentLang() : "ru");
-  const myGen = narrateGen;
-  const utter = new SpeechSynthesisUtterance(data.text);
-  utter.lang = lang === "en" ? "en-US" : lang === "lv" ? "lv-LV" : "ru-RU";
-  // Calmer tour voice
-  utter.rate = 0.86;
-  utter.pitch = 0.95;
-  utter.volume = 1;
-  try {
-    var pref = pickCalmVoice(utter.lang);
-    if (pref) {
-      utter.voice = pref;
-      if (pref.lang) utter.lang = pref.lang;
-    }
-  } catch (e) {}
-
-  function finishIfCurrent() {
-    if (myGen !== narrateGen) return;
-    narratePlaying = false;
-    updatePlayButtonLabel(false);
-    if (typeof showNarratePanel === "function") showNarratePanel(index);
-  }
-  utter.onend = finishIfCurrent;
-  utter.onerror = function (ev) {
-    // Ignore intentional cancel/interrupt from stopNarration
-    if (myGen !== narrateGen) return;
-    var err = ev && ev.error;
-    if (err === "interrupted" || err === "canceled" || err === "cancelled") {
-      finishIfCurrent();
-      return;
-    }
-    finishIfCurrent();
-  };
-  narrateUtterance = utter;
-  narratePlaying = true;
-  updatePlayButtonLabel(true);
-
-  // If voices not loaded yet (Chrome), wait briefly then speak
-  function doSpeak() {
-    if (myGen !== narrateGen) return;
-    try {
-      if (!utter.voice) {
-        var pref2 = pickCalmVoice(utter.lang);
-        if (pref2) {
-          utter.voice = pref2;
-          if (pref2.lang) utter.lang = pref2.lang;
-        }
-      }
-      window.speechSynthesis.speak(utter);
-    } catch (e) {
-      finishIfCurrent();
-    }
-  }
-  var voices = [];
-  try { voices = window.speechSynthesis.getVoices() || []; } catch (e) {}
-  if (!voices.length) {
-    setTimeout(doSpeak, 120);
-  } else {
-    doSpeak();
-  }
-}
-
-function toggleNarration() {
-  if (narratePlaying) {
-    stopNarration();
-    // Keep the presentation text panel visible after stopping voice
-    if (typeof showNarratePanel === "function") showNarratePanel(currentIndex);
-    return;
-  }
-  speakNarration(currentIndex);
-}
-
-(function initNarrationUI() {
-  const playBtn = document.getElementById("lbPlay");
-  const closeBtn = document.getElementById("lbNarrateClose");
-  if (playBtn) playBtn.addEventListener("click", function (e) {
-    e.stopPropagation();
-    toggleNarration();
-  });
-  if (closeBtn) closeBtn.addEventListener("click", function (e) {
-    e.stopPropagation();
-    stopNarration();
-    hideNarratePanel();
-  });
-  // Start tour from middle column button — open first photo in lightbox
-  const tourBtn = document.getElementById("btnStartTour");
-  if (tourBtn) {
-    tourBtn.addEventListener("click", function (e) {
-      e.preventDefault();
-      if (typeof openLightbox === "function") {
-        openLightbox(0);
-        // auto-open panel + optional auto-speak after short delay
-        setTimeout(function () {
-          if (typeof speakNarration === "function") speakNarration(0);
-        }, 350);
-      }
-    });
-  }
-  if (window.speechSynthesis) {
-    // Preload voice list (Chrome loads async)
-    var warm = function () { try { window.speechSynthesis.getVoices(); } catch (e) {} };
-    warm();
-    window.speechSynthesis.onvoiceschanged = warm;
-  }
-})();
-
 
 
 /* ===== Page transitions (лёгкие: opacity + transform, ~200мс) ===== */
@@ -1813,7 +1388,7 @@ function initCardMenu(host) {
   });
 
   function listingUrl() {
-    var u = new URL("index.html", location.href);
+    var u = new URL(host.getAttribute("data-url") || card.getAttribute("href") || "index.html", location.href);
     u.search = "?lang=" + lang();
     return u.href;
   }
@@ -1862,7 +1437,7 @@ function initCardMenu(host) {
     if (!item) return;
     var action = item.getAttribute("data-card-action");
     if (action === "pdf") {
-      window.open("Tulpe-24-Rajumi-" + lang() + ".pdf", "_blank", "noopener,noreferrer");
+      window.open((host.getAttribute("data-pdf") || "Tulpe-24-Rajumi") + "-" + lang() + ".pdf", "_blank", "noopener,noreferrer");
       closeMenu();
     } else if (action === "share") {
       var url = listingUrl();
@@ -1899,7 +1474,7 @@ function updateFavEmpty() {
     setLanguage(currentLang(), true);          // перевести и подставить ?lang/?theme в новые ссылки
     updateFavEmpty();
   }
-  document.querySelectorAll(".property-card-host").forEach(initCardMenu);
+  document.querySelectorAll(".property-card-host").forEach(function (h) { initCardMenu(h); initSmartWidgets(h); });
 
   // Кнопка «Помеченные» в нижнем блоке объекта
   document.querySelectorAll("[data-fav-toggle]").forEach(function (btn) {
@@ -1908,4 +1483,346 @@ function updateFavEmpty() {
       favToast(favText(added ? "fav_added" : "fav_removed"));
     });
   });
+})();
+
+
+
+/* =====================================================================
+   SMART WIDGETS (телефонная версия карточки, ширина ≤ 780px)
+   В стиле «умной стопки» iPhone: вертикальное смахивание переключает
+   • фотографии (главное фото листается, внизу лента миниатюр)
+   • страницы блока: 1 — цена и характеристики, 2 — описание
+   Работает пальцем, мышью (перетаскивание), колесом/двумя пальцами на трекпаде и клавишами.
+   Смахивание ВНИЗ — следующая страница, ВВЕРХ — предыдущая (стопка зациклена).
+   ===================================================================== */
+var SW_PHONE, SW_REDUCE;              // создаются лениво (swMQ), без инициализатора — чтобы не сбрасываться после первого вызова
+function swMQ() {
+  if (!SW_PHONE) SW_PHONE = window.matchMedia("(max-width: 780px)");
+  if (!SW_REDUCE) SW_REDUCE = window.matchMedia("(prefers-reduced-motion: reduce)");
+}
+
+function swText(key, vars) {
+  var s = favText(key) || "";
+  if (vars) Object.keys(vars).forEach(function (k) { s = s.replace("{" + k + "}", vars[k]); });
+  return s;
+}
+
+/* Вертикальный пейджер с зацикливанием.
+   o.root     — окно (overflow hidden), o.count — число страниц,
+   o.elFor(i, curEl) — элемент для страницы i (curEl — текущий, чтобы выбрать свободный слот),
+   o.fill(el, i)     — подготовить содержимое (для фото),
+   o.onChange(i)     — страница сменилась. */
+function VStack(o) {
+  swMQ();
+  var root = o.root, count = o.count, index = o.index || 0;
+  var EASE = "cubic-bezier(0.22, 1, 0.36, 1)";
+  var cur = o.elFor(index, null), inc = null, incIdx = 0, incDir = 0;
+  var anim = false, animKind = "", timer = 0, drag = null;
+  var lockUntil = 0, acc = 0, accTimer = 0, justDragged = false;
+  cur.classList.add("is-cur");
+
+  function H() { return root.clientHeight || 1; }
+  function active() { return o.active ? o.active() : true; }
+  function clear(el) { el.style.transition = ""; el.style.transform = ""; el.style.opacity = ""; }
+
+  function prepare(dir, target) {
+    if (inc) { inc.classList.remove("is-inc"); clear(inc); }
+    incDir = dir;
+    incIdx = (typeof target === "number") ? target : (index + dir + count) % count;
+    inc = o.elFor(incIdx, cur);
+    if (o.fill) o.fill(inc, incIdx);
+    clear(inc);
+    inc.classList.add("is-inc");
+    inc.style.transform = "translate3d(0," + (-dir * H()) + "px,0) scale(0.95)";
+    inc.style.opacity = "0.45";
+  }
+  function apply(dy) {
+    var h = H(), p = Math.min(1, Math.abs(dy) / h);
+    cur.style.transform = "translate3d(0," + dy + "px,0) scale(" + (1 - 0.05 * p) + ")";
+    cur.style.opacity = String(1 - 0.55 * p);
+    inc.style.transform = "translate3d(0," + (-incDir * h + dy) + "px,0) scale(" + (0.95 + 0.05 * p) + ")";
+    inc.style.opacity = String(0.45 + 0.55 * p);
+  }
+  function finish() {
+    clearTimeout(timer);
+    if (!anim) return;
+    anim = false;
+    if (animKind === "commit") {
+      cur.classList.remove("is-cur"); clear(cur);
+      inc.classList.remove("is-inc"); inc.classList.add("is-cur"); clear(inc);
+      cur = inc; inc = null; index = incIdx;
+      if (o.onChange) o.onChange(index);
+    } else {                                  // snap back
+      inc.classList.remove("is-inc"); clear(inc); clear(cur); inc = null;
+    }
+    animKind = "";
+  }
+  function commit(dir) {
+    var h = H(), dur = SW_REDUCE.matches ? 1 : 420;
+    anim = true; animKind = "commit";
+    var tr = "transform " + dur + "ms " + EASE + ", opacity " + dur + "ms " + EASE;
+    cur.style.transition = tr; inc.style.transition = tr;
+    void root.offsetWidth;
+    cur.style.transform = "translate3d(0," + (dir * h) + "px,0) scale(0.95)";
+    cur.style.opacity = "0";
+    inc.style.transform = "translate3d(0,0,0) scale(1)";
+    inc.style.opacity = "1";
+    timer = setTimeout(finish, dur + 40);
+  }
+  function snapBack() {
+    var dur = SW_REDUCE.matches ? 1 : 320;
+    anim = true; animKind = "back";
+    var tr = "transform " + dur + "ms " + EASE + ", opacity " + dur + "ms " + EASE;
+    cur.style.transition = tr; inc.style.transition = tr;
+    cur.style.transform = "translate3d(0,0,0) scale(1)"; cur.style.opacity = "1";
+    inc.style.transform = "translate3d(0," + (-incDir * H()) + "px,0) scale(0.95)"; inc.style.opacity = "0.45";
+    timer = setTimeout(finish, dur + 40);
+  }
+
+  // Программный переход (колесо, клавиши, миниатюры, точки)
+  function go(dir, target) {
+    if (count < 2 || !active()) return;
+    if (anim) finish();
+    if (drag && drag.started) return;
+    var idx = (typeof target === "number") ? target : (index + dir + count) % count;
+    if (idx === index) return;
+    prepare(dir, idx);
+    void root.offsetWidth;
+    commit(dir);
+  }
+
+  /* --- Перетаскивание (палец / мышь / перо) --- */
+  root.addEventListener("pointerdown", function (e) {
+    if (!active() || count < 2) return;
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    if (e.target.closest && e.target.closest("[data-sw-ignore]")) return;
+    if (anim) finish();
+    drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, started: false, dir: 0, dy: 0, samples: [{ t: performance.now(), y: e.clientY }] };
+  });
+  root.addEventListener("pointermove", function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var dx = e.clientX - drag.x0, dy = e.clientY - drag.y0;
+    if (!drag.started) {
+      if (Math.abs(dy) < 6 && Math.abs(dx) < 6) return;
+      if (Math.abs(dx) > Math.abs(dy)) { drag = null; return; }       // горизонтальный жест игнорируем
+      drag.started = true;
+      if (e.pointerType !== "touch") { try { root.setPointerCapture(e.pointerId); } catch (err) {} }   // у касаний захват уже неявный
+    }
+    e.preventDefault();
+    var now = performance.now();
+    drag.dy = dy;                                   // последняя координата берём из движения (у pointerup она может быть пустой)
+    drag.samples.push({ t: now, y: e.clientY });
+    while (drag.samples.length > 2 && now - drag.samples[0].t > 120) drag.samples.shift();
+    var dir = dy > 0 ? 1 : -1;
+    if (!inc || incDir !== dir) prepare(dir);
+    drag.dir = dir;
+    apply(dy);
+  });
+  function endDrag(e, cancelled) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var d = drag; drag = null;
+    if (!d.started) return;
+    try { root.releasePointerCapture(e.pointerId); } catch (err) {}
+    justDragged = true; setTimeout(function () { justDragged = false; }, 80);
+    var dy = d.dy, h = H();
+    var s0 = d.samples[0], s1 = d.samples[d.samples.length - 1];
+    var v = (s1.t - s0.t) > 0 ? (s1.y - s0.y) / (s1.t - s0.t) : 0;          // px/мс за последние ~120 мс
+    var sameDir = inc && ((dy > 0 && incDir === 1) || (dy < 0 && incDir === -1));
+    var flick = Math.abs(v) > 0.3 && ((v > 0 && incDir === 1) || (v < 0 && incDir === -1)) && Math.abs(dy) > 14;
+    if (!cancelled && sameDir && (Math.abs(dy) > h * 0.22 || flick)) commit(incDir); else if (inc) snapBack();
+  }
+  root.addEventListener("pointerup", function (e) { endDrag(e, false); });
+  root.addEventListener("pointercancel", function (e) { endDrag(e, true); });
+  root.addEventListener("lostpointercapture", function (e) { if (e.target === root && drag && drag.started && e.pointerId === drag.id) endDrag(e, true); });
+
+  // Нативное перетаскивание картинок/ссылки отключаем, а клик после перетаскивания не считаем нажатием
+  root.addEventListener("dragstart", function (e) { e.preventDefault(); });
+  root.addEventListener("click", function (e) { if (justDragged) { e.preventDefault(); e.stopPropagation(); } }, true);
+
+  /* --- Колесо мыши / два пальца на трекпаде: прокрутка «вверх» (пальцы вниз) — следующая --- */
+  root.addEventListener("wheel", function (e) {
+    if (!active() || count < 2) return;
+    if (Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+    e.preventDefault();
+    var now = Date.now();
+    if (anim || now < lockUntil) { lockUntil = Math.max(lockUntil, now + 130); return; }    // «хвост» инерции не листает дальше
+    acc += e.deltaY;
+    clearTimeout(accTimer); accTimer = setTimeout(function () { acc = 0; }, 160);
+    if (Math.abs(acc) >= 30) {
+      var dir = acc < 0 ? 1 : -1;
+      acc = 0;
+      go(dir);
+      lockUntil = now + 450;
+    }
+  }, { passive: false });
+
+  /* --- Клавиши --- */
+  root.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); go(1); }
+    else if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+  });
+
+  return {
+    go: go,
+    goTo: function (i) { if (i !== index) go(i > index ? 1 : -1, i); },
+    get index() { return index; },
+    get cur() { return cur; }
+  };
+}
+
+/* Вертикальные точки-индикатор (как у «умной стопки»): окно до 7 точек, края уменьшены */
+function swRenderDots(box, count, index, onPick) {
+  var WIN = Math.min(count, 7), PITCH = 11;
+  if (!box._built) {
+    box.innerHTML = '<div class="sw-dots-win"><div class="sw-dots-col"></div></div>';
+    var col = box.querySelector(".sw-dots-col");
+    for (var i = 0; i < count; i++) {
+      var d = document.createElement("span");
+      d.className = "sw-dot";
+      d.dataset.i = i;
+      col.appendChild(d);
+      if (onPick) d.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); onPick(+ev.currentTarget.dataset.i); });
+    }
+    box.querySelector(".sw-dots-win").style.height = (WIN * PITCH) + "px";
+    box._built = true;
+  }
+  var start = Math.max(0, Math.min(index - 3, count - WIN));
+  box.querySelector(".sw-dots-col").style.transform = "translateY(" + (-start * PITCH) + "px)";
+  Array.prototype.forEach.call(box.querySelectorAll(".sw-dot"), function (d, i) {
+    var inWin = i >= start && i < start + WIN;
+    var edge = count > WIN && inWin && ((i === start && start > 0) || (i === start + WIN - 1 && start + WIN < count));
+    d.className = "sw-dot" + (i === index ? " is-active" : "") + (edge ? " is-edge" : "") + (inWin ? "" : " is-out");
+  });
+}
+
+function initSmartWidgets(host) {
+  if (!host) return;
+  swMQ();
+  // Карточка — это ссылка: браузер иначе начинает её «родное» перетаскивание и отменяет жест смахивания
+  var cardLink = host.querySelector(".property-card");
+  if (cardLink && !cardLink.dataset.swDrag) {
+    cardLink.dataset.swDrag = "1";
+    cardLink.addEventListener("dragstart", function (e) { if (SW_PHONE.matches) e.preventDefault(); });
+  }
+  var photo = host.querySelector(".sw-photo");
+  var info = host.querySelector(".sw-info");
+
+  /* ---------- Фото-виджет ---------- */
+  if (photo && !photo.dataset.ready) {
+    photo.dataset.ready = "1";
+    var names = (photo.dataset.photos || "").split(",").filter(Boolean);
+    var viewport = photo.querySelector(".sw-viewport");
+    var slots = Array.prototype.slice.call(viewport.querySelectorAll(".sw-slide"));
+    var dots = photo.querySelector(".sw-dots");
+    var live = photo.querySelector(".sw-live");
+    var strip = host.querySelector(".sw-thumbs");
+    var alt = photo.dataset.alt || "";
+    var full = {};                         // какие полноразмерные файлы уже загружены
+    var thumbEls = [];
+    var started = false;
+
+    var loadFull = function (n, cb) {
+      if (full[n]) { if (cb) cb(); return; }
+      var im = new Image();
+      im.onload = function () { full[n] = 1; if (cb) cb(); };
+      im.src = "images/" + n + ".jpg";
+    };
+    var setImg = function (slot, i) {
+      var img = slot.querySelector("img"), n = names[i];
+      img.alt = alt + " — " + (i + 1);
+      img.dataset.n = n;
+      if (full[n]) img.src = "images/" + n + ".jpg";
+      else {
+        img.src = "images/thumbs/" + n + ".jpg";              // мгновенно — миниатюра, затем полный размер
+        loadFull(n, function () { if (img.dataset.n === n) img.src = "images/" + n + ".jpg"; });
+      }
+    };
+
+    var stack = null;
+    var update = function (i) {
+      swRenderDots(dots, names.length, i, null);
+      live.textContent = swText("sw_photo_of", { n: i + 1, t: names.length });
+      thumbEls.forEach(function (t, k) { t.classList.toggle("is-active", k === i); t.setAttribute("aria-current", k === i ? "true" : "false"); });
+      var t = thumbEls[i];
+      if (t && strip && strip.scrollWidth > strip.clientWidth) {
+        strip.scrollTo({ left: t.offsetLeft - (strip.clientWidth - t.offsetWidth) / 2, behavior: SW_REDUCE.matches ? "auto" : "smooth" });
+      }
+      loadFull(names[i]);                                       // соседние — заранее, чтобы листание было чётким
+      loadFull(names[(i + 1) % names.length]);
+      loadFull(names[(i - 1 + names.length) % names.length]);
+    };
+
+    stack = VStack({
+      root: viewport, count: names.length, index: 0,
+      elFor: function (i, curEl) { return curEl ? (slots[0] === curEl ? slots[1] : slots[0]) : slots[0]; },
+      fill: setImg, onChange: update, active: function () { return SW_PHONE.matches; }
+    });
+    photo.addEventListener("keydown", function (e) {
+      if (e.target !== photo) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); stack.go(1); }
+      if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); stack.go(-1); }
+    });
+    // события стека вешаются на viewport; для фокуса на самом виджете дублируем колесо/перетаскивание через viewport (он занимает весь виджет)
+
+    // Лента миниатюр
+    if (strip) {
+      names.forEach(function (n, i) {
+        var t = document.createElement("span");
+        t.className = "sw-thumb";
+        t.setAttribute("role", "button"); t.tabIndex = 0;
+        t.innerHTML = '<img alt="" loading="lazy" decoding="async" draggable="false" src="images/thumbs/' + n + '.jpg">';
+        var pick = function (ev) { ev.preventDefault(); ev.stopPropagation(); stack.goTo(i); };
+        t.addEventListener("click", pick);
+        t.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") pick(ev); });
+        strip.appendChild(t); thumbEls.push(t);
+      });
+    }
+
+    var start = function () {
+      if (started || !SW_PHONE.matches) return;
+      started = true;
+      setImg(slots[0], 0);
+      update(0);
+      photo.setAttribute("aria-label", swText("sw_photos"));
+      if (strip) strip.setAttribute("aria-label", swText("sw_photos"));
+    };
+    start();
+    if (SW_PHONE.addEventListener) SW_PHONE.addEventListener("change", start); else SW_PHONE.addListener(start);
+  }
+
+  /* ---------- Виджет «цена и характеристики / описание» ---------- */
+  if (info && !info.dataset.ready) {
+    info.dataset.ready = "1";
+    var vp = info.querySelector(".sw-viewport");
+    var panels = Array.prototype.slice.call(vp.querySelectorAll(".sw-slide"));
+    var idots = info.querySelector(".sw-dots");
+    var ilive = info.querySelector(".sw-live");
+    var istack = null;
+    var label = function (i) { return swText(panels[i].getAttribute("data-sw-name")); };
+    var iupdate = function (i) {
+      swRenderDots(idots, panels.length, i, function (k) { istack.goTo(k); });
+      ilive.textContent = swText("sw_page_of", { name: label(i), n: i + 1, t: panels.length });
+      info.setAttribute("aria-label", label(i));
+    };
+    istack = VStack({
+      root: vp, count: panels.length, index: 0,
+      elFor: function (i) { return panels[i]; },
+      onChange: iupdate, active: function () { return SW_PHONE.matches; }
+    });
+    info.addEventListener("keydown", function (e) {
+      if (e.target !== info) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); istack.go(1); }
+      if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); istack.go(-1); }
+    });
+    iupdate(0);
+  }
+}
+
+
+// Подписи к фото на странице второго объекта — те же значения, что и в переводах
+(function () {
+  var id = document.body && document.body.dataset.listing;
+  var prof = id && LISTING_PROFILES[id];
+  if (!prof) return;
+  if (typeof photoAnnotations !== "undefined") listingTxDeep(prof, photoAnnotations);
 })();

@@ -131,6 +131,14 @@
 
 </head>
 <body data-page="map">
+<script>
+  // Какой объект показывать на карте: ?listing=tulpe25 (по умолчанию — Tulpe 24)
+  (function () {
+    try {
+      if (new URLSearchParams(location.search).get("listing") === "tulpe25") document.body.dataset.listing = "tulpe25";
+    } catch (e) {}
+  })();
+</script>
 
   <header class="header">
     <div class="header-inner">
@@ -188,9 +196,21 @@
 
     <div class="map-actions">
       <a class="btn-primary" href="https://www.google.com/maps/search/?api=1&query=Tulpe+24,+Rājumi,+Latvia" target="_blank" rel="noopener" data-i18n="map_google">Google Maps</a>
-      <a class="btn-secondary" href="index.html" data-i18n="map_back">← К объявлению</a>
+      <a class="btn-secondary" href="tulpe-24.html" data-i18n="map_back">← К объявлению</a>
     </div>
   </main>
+<script>
+  (function () {
+    if (document.body.dataset.listing !== "tulpe25") return;
+    var q = "Ozolu iela 8, Jaunolaine, Latvia";
+    var map = document.getElementById("mapGoogle");
+    if (map) map.src = "https://maps.google.com/maps?q=" + encodeURIComponent(q) + "&z=16&output=embed";
+    var g = document.querySelector(".map-actions .btn-primary");
+    if (g) g.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+    var back = document.querySelector(".map-actions .btn-secondary");
+    if (back) back.href = "tulpe-25.html";
+  })();
+</script>
 <script src="script.js" defer></script>
 </body>
 </html>
